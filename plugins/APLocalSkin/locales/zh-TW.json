@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-TW",
+  "messages": {
+    "window.title": "APLocalSkin",
+    "plugin.description": "本地主角衣櫃、角色與奇波造型、宿舍外觀，支援儲存、還原與清空紀錄",
+    "wardrobe": "主角衣櫃",
+    "hero-skins": "角色造型",
+    "pet-skins": "奇波造型",
+    "dorm": "宿舍外觀",
+    "error.record-file": "無法讀寫紀錄檔案",
+    "error.record-data": "紀錄檔案無效或不相容",
+    "error.feature": "目前遊戲狀態無法套用此設定",
+    "error.operation": "目前遊戲狀態無法執行此操作",
+    "dorm.default": "預設",
+    "dorm.normal": "一般服裝",
+    "restore": "還原衣櫃",
+    "refresh": "刷新角色",
+    "clear": "清空本機紀錄",
+    "record-file": "紀錄檔案",
+    "save": "匯出紀錄",
+    "load": "匯入紀錄",
+    "error.hook-coverage": "重新載入插件程式以還原方法掛鉤"
+  }
+}
