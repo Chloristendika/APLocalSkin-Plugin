@@ -2,7 +2,8 @@ cmake_minimum_required(VERSION 3.22)
 project(APLocalSkin LANGUAGES CXX)
 
 find_package(CabbirdSDK 1 CONFIG REQUIRED)
-set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
+# Cabbird manually maps plugin images and requires the dynamic MSVC runtime (/MD, /MDd).
+set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>DLL")
 
 set(plugin_manifest "${CMAKE_CURRENT_SOURCE_DIR}/plugins/APLocalSkin/manifest.json")
 set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS "${plugin_manifest}")
