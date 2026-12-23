@@ -61,3 +61,10 @@ Open the **APLocalSkin** window from the plugin manager and enable the appearanc
 | Record File | Name of the file used for export and import; defaults to `skins.cfg` |
 | Export Records | Writes the current appearance records in Kibo-compatible JSON format |
 | Import Records | Validates and restores appearance choices and switches from an exported record file |
+
+## Disclaimer
+
+> [!WARNING]
+> Cabbird is a tool for research, diagnostics, and plugin development. It is not an officially supported game product. Use it at your own risk, and comply with the laws and regulations of your region and the game's user agreement.
+>
+> Logs, crash dumps, profile data, and diagnostic packages may contain sensitive information. Review and redact them before sharing.
