@@ -65,6 +65,6 @@ Open the **APLocalSkin** window from the plugin manager and enable the appearanc
 ## Disclaimer
 
 > [!WARNING]
-> Cabbird is a tool for research, diagnostics, and plugin development. It is not an officially supported game product. Use it at your own risk, and comply with the laws and regulations of your region and the game's user agreement.
+> APLocalSkin is a third-party plugin intended for research, diagnostics, and local appearance testing. It is not an officially supported game product. Use it at your own risk, and comply with the laws and regulations of your region and the game's user agreement.
 >
 > Logs, crash dumps, profile data, and diagnostic packages may contain sensitive information. Review and redact them before sharing.
